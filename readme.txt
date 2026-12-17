@@ -2,7 +2,7 @@
 Contributors:      asad5516
 Tags:              reading time, estimated reading time, read time, reading duration, minute read
 Requires at least: 5.0
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        1.1.0
 Requires PHP:      7.4
 License:           GPL v2 or later
